@@ -7,6 +7,6 @@ export default defineConfig({
   server: {
     host: true,
     port: 8000,
-    allowedHosts: true
+    allowedHosts: '.ap-southeast-2.compute.amazonaws.com'
   }
 })
